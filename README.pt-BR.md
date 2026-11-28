@@ -39,6 +39,6 @@ Armazenamento persistente local, histórico individual por processo e notificaç
 
 ## Licença
 
-Nenhuma licença foi escolhida. Todos os direitos estão reservados até a escolha pelo autor.
+Distribuído sob a [licença MIT](LICENSE).
 
 O processo ocioso do sistema (PID 0) é excluído no Windows; o tempo de coleta pode tornar os intervalos reais maiores que o configurado.

@@ -44,6 +44,6 @@ Persistent local storage, richer process histories and optional notifications.
 
 ## License
 
-No license has been selected. All rights reserved until the author chooses one.
+Licensed under the [MIT License](LICENSE).
 
 The System Idle Process (PID 0) is excluded on Windows; collection time can make actual intervals longer than configured.
